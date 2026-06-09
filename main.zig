@@ -49,7 +49,6 @@ const Bullets = struct {
                 bullet.rect.y > 600)
             {
                 _ = self.bullets.swapRemove(i);
-                // don't increment i
             } else {
                 i += 1;
             }
